@@ -27,7 +27,7 @@ opposite, in two sleeves sharing the 5 position slots:
   stop-loss, ~3h max-hold. Buying later/higher, adding into strength,
   tight stops, and short holds all tested worse.
 - **Guardrail sleeve (1 slot):** tiny 0.0125 SOL flips on liquid, active
-  coins (real reserve ≥ 12 SOL), sold after ~4 minutes or a small TP/SL,
+  coins (real reserve ≥ 8 SOL), sold after ~3 minutes or a small TP/SL,
   until 28 distinct coins have a ≥ 0.01 SOL round trip — clearing the
   20-coin guardrail with margin for a few thousandths of a SOL in fees.
 
@@ -35,11 +35,11 @@ opposite, in two sleeves sharing the 5 position slots:
 
 `grade-local` on the published dev kit (24h window, process driver):
 
-- Net PnL **+0.021 SOL** on 10 SOL paper capital (90% interval
-  −0.119 … +0.181 SOL — i.e. statistically indistinguishable from zero)
-- 147 fills over 76 coins, 76 round trips, win rate 30.3%
-- Max drawdown 1.07%, guardrails met
-- Neighbouring parameter sets scored −0.085 … +0.021 SOL on the same
+- Net PnL **+0.044 SOL** on 10 SOL paper capital (90% interval
+  −0.101 … +0.199 SOL — i.e. statistically indistinguishable from zero)
+- 161 fills over 83 coins, 83 round trips, win rate 36.1%
+- Max drawdown 0.80%, guardrails met
+- Neighbouring parameter sets scored −0.085 … +0.044 SOL on the same
   window; for comparison the house pilot bots scored −0.47 (sniper),
   −3.86 (reversion) and −9.46 (momentum) SOL, and equal-weight −0.019 SOL
   while missing the guardrail.

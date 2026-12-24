@@ -26,7 +26,7 @@
 // Two sleeves share the 5 position slots:
 //  - Core (up to 4-5 slots): crossing entries as above, held up to ~3h.
 //  - Guardrail (1 slot, until safely past the bar): tiny 0.0125 SOL flips
-//    on liquid, active coins, sold after ~4 minutes or a small TP/SL, so
+//    on liquid, active coins, sold after ~3 minutes or a small TP/SL, so
 //    the >=20 distinct-coin round-trip guardrail is cleared with margin
 //    at a cost of a few thousandths of a SOL in fees.
 
@@ -54,10 +54,10 @@ const CORE_MAX_HOLD_SLOTS = 51_000;
 // Guardrail sleeve.
 const GUARDRAIL_TARGET_DISTINCT = 28;
 const SLEEVE_BUY = 12_500_000; // 0.0125 SOL
-const SLEEVE_MIN_RESERVE_SOL = 12;
-const SLEEVE_MIN_TRADES = 20;
+const SLEEVE_MIN_RESERVE_SOL = 8;
+const SLEEVE_MIN_TRADES = 8;
 const SLEEVE_MAX_STALE_SLOTS = 60;
-const SLEEVE_HOLD_SLOTS = 1_200; // ~4 min
+const SLEEVE_HOLD_SLOTS = 900; // ~4 min
 const SLEEVE_TAKE_PROFIT = 0.06;
 const SLEEVE_STOP_LOSS = -0.08;
 const SLEEVE_DEADLINE_SLOT_OFFSET = 88_000; // stop starting flips late
